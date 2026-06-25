@@ -22,29 +22,29 @@ Interactive Chat Interface - Beautiful, responsive UI
 REST API - Flask-based API endpoints
 
 🏗️ Project Structure
-text
 LLM_API/
 │
 ├── app.py                     # Main Flask application
 ├── requirements.txt           # Python dependencies
 ├── training_data.txt          # Training data for intent classifier
+├── .env                       # Environment variables (API keys)
 │
 ├── nlp/                       # NLP Module
 │   ├── __init__.py
-│   ├── preprocess.py         # Text preprocessing
-│   ├── tfidf.py              # TF-IDF feature extraction
-│   ├── intent.py             # Intent classification
-│   ├── ner.py                # Named Entity Recognition
-│   └── pipeline.py           # Complete NLP pipeline
+│   ├── preprocess.py          # Text preprocessing
+│   ├── tfidf.py               # TF-IDF feature extraction
+│   ├── intent.py              # Intent classification
+│   ├── ner.py                 # Named Entity Recognition
+│   └── pipeline.py            # Complete NLP pipeline
 │
 ├── llm/                       # LLM Module
 │   ├── __init__.py
-│   ├── model.py              # Hugging Face API integration
-│   ├── prompt_builder.py     # Prompt engineering
-│   └── generator.py          # Response generation
+│   ├── model.py               # Hugging Face API integration
+│   ├── prompt_builder.py      # Prompt engineering
+│   └── generator.py           # Response generation
 │
 └── templates/
-    └── index.html            # Chat interface
+    └── index.html             # Chat interface
 🚀 Quick Start
 Prerequisites
 Python 3.8 or higher
