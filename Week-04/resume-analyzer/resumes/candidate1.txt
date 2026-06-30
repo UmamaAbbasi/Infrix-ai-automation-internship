@@ -1,0 +1,27 @@
+John Doe
+Email: john.doe@email.com
+Phone: +1-555-123-4567
+
+Professional Summary:
+Experienced Software Engineer with 5 years of experience in Python development and Machine Learning.
+
+Skills:
+Python, Machine Learning, NLP, Data Analysis, Deep Learning, PyTorch, AWS
+
+Education:
+Master's in Computer Science - Stanford University (2018)
+Bachelor's in Computer Engineering - MIT (2016)
+
+Experience:
+Senior Software Engineer - Google (2020-Present)
+- Developed ML models for search ranking
+- Implemented NLP pipelines for text classification
+- Led team of 5 engineers
+
+Software Engineer - Amazon (2018-2020)
+- Built data analytics platform
+- Automated data processing workflows
+
+Key Achievements:
+- Improved search accuracy by 25%
+- Reduced model training time by 40%

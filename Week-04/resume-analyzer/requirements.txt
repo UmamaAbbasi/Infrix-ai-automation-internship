@@ -1,0 +1,7 @@
+ollama
+pypdf2
+pdfplumber
+openpyxl
+python-docx
+streamlit
+pandas

@@ -1,0 +1,32 @@
+Sarah Johnson
+Email: sarah.j@datascience.com
+Phone: +1-555-987-6543
+
+Professional Summary:
+Results-driven Data Scientist with 4 years of experience in predictive modeling and business analytics. Passionate about leveraging data to drive strategic decisions.
+
+Skills:
+Python, R, SQL, Machine Learning, Deep Learning, TensorFlow, Tableau, Power BI, Statistics, A/B Testing
+
+Education:
+Master's in Data Science - University of California, Berkeley (2020)
+Bachelor's in Statistics - University of Texas (2018)
+
+Experience:
+Data Scientist - Microsoft (2021-Present)
+- Developed predictive models for customer churn with 92% accuracy
+- Created dashboards for executive decision-making
+- Led A/B testing initiatives resulting in 15% revenue increase
+
+Data Analyst - Deloitte (2020-2021)
+- Analyzed large datasets for financial clients
+- Automated reporting processes using Python scripts
+
+Key Achievements:
+- Reduced customer churn by 20% through ML models
+- Saved $2M annually through process optimization
+- Published 3 research papers on predictive analytics
+
+Certifications:
+- AWS Certified Machine Learning
+- Google Professional Data Engineer

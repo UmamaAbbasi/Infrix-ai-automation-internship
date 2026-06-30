@@ -1,0 +1,33 @@
+Michael Chen
+Email: michael.chen@dev.com
+Phone: +1-555-456-7890
+
+Professional Summary:
+Creative Frontend Developer with 3 years of experience building responsive and user-friendly web applications. Strong expertise in modern JavaScript frameworks and UI/UX design.
+
+Skills:
+JavaScript, React, Next.js, TypeScript, HTML5, CSS3, Tailwind CSS, Redux, Git, Figma, Responsive Design
+
+Education:
+Bachelor's in Computer Science - University of Washington (2021)
+Frontend Development Certificate - Coursera
+
+Experience:
+Frontend Developer - Spotify (2022-Present)
+- Built responsive music player interface with React
+- Optimized web performance improving load time by 40%
+- Implemented dark mode and accessibility features
+
+Junior Developer - StartupXYZ (2021-2022)
+- Developed landing pages for multiple clients
+- Collaborated with designers to implement UI mockups
+- Maintained codebase using Git workflows
+
+Key Achievements:
+- Increased user engagement by 30% through UI improvements
+- Reduced bundle size by 25% using code splitting
+- Mentored 3 junior developers in React best practices
+
+Portfolio:
+- Personal website: michaelchen.dev
+- GitHub: github.com/michael-chen
