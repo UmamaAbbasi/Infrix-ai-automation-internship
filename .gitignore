@@ -23,3 +23,22 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# Data files - IMPORTANT!
+*.csv
+*.xlsx
+*.db
+*.sqlite
+
+# Week-04 specific
+Week-04/resume-analyzer/__pycache__/
+Week-04/resume-analyzer/output/*.xlsx
+
+# Week-05 specific
+Week-05/venv/
+Week-05/__pycache__/
+
+# Final Project specific
+Final-Project/competitor-warroom/data/*.csv
+Final-Project/competitor-warroom/__pycache__/
+Final-Project/competitor-warroom/*.pyc
